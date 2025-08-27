@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { Exercise } from '../types/verbs';
+import { Tooltip } from './Tooltip';
 
 interface ExerciseCardProps {
   exercise: Exercise;
@@ -76,7 +77,18 @@ export const ExerciseCard: React.FC<ExerciseCardProps> = ({ exercise, onAnswer, 
   return (
     <View style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.question}>{exercise.question}</Text>
+        <View style={styles.questionContainer}>
+          <Text style={styles.question}>
+            What is the {exercise.type === 'pastSimple' ? 'past simple' : 'past participle'} form of{' '}
+            <Tooltip
+              content={exercise.verb.translation}
+              position="top"
+            >
+              <Text style={styles.verbInQuestion}>{exercise.verb.infinitive}</Text>
+            </Tooltip>
+            ?
+          </Text>
+        </View>
         <Text style={styles.verbInfo}>
           {exercise.type === 'pastSimple' ? 'Past Simple' : 'Past Participle'}
         </Text>
@@ -134,12 +146,19 @@ const styles = StyleSheet.create({
   header: {
     marginBottom: 24,
   },
+  questionContainer: {
+    marginBottom: 8,
+  },
   question: {
     fontSize: 20,
     fontWeight: '600',
     color: '#1a1a1a',
-    marginBottom: 8,
     textAlign: 'center',
+    lineHeight: 28,
+  },
+  verbInQuestion: {
+    color: '#007bff',
+    fontWeight: '700',
   },
   verbInfo: {
     fontSize: 14,
