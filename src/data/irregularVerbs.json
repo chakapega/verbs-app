@@ -218,5 +218,335 @@
       "pastSimple": ["bringed", "brings"],
       "pastParticiple": ["bringed", "brings"]
     }
+  },
+  {
+    "id": 21,
+    "infinitive": "begin",
+    "pastSimple": "began",
+    "pastParticiple": "begun",
+    "translation": "начинать",
+    "incorrectOptions": {
+      "pastSimple": ["begined", "begins"],
+      "pastParticiple": ["began", "begined"]
+    }
+  },
+  {
+    "id": 22,
+    "infinitive": "break",
+    "pastSimple": "broke",
+    "pastParticiple": "broken",
+    "translation": "ломать",
+    "incorrectOptions": {
+      "pastSimple": ["breaked", "breaks"],
+      "pastParticiple": ["broke", "breaked"]
+    }
+  },
+  {
+    "id": 23,
+    "infinitive": "choose",
+    "pastSimple": "chose",
+    "pastParticiple": "chosen",
+    "translation": "выбирать",
+    "incorrectOptions": {
+      "pastSimple": ["choosed", "chooses"],
+      "pastParticiple": ["chose", "choosed"]
+    }
+  },
+  {
+    "id": 24,
+    "infinitive": "drive",
+    "pastSimple": "drove",
+    "pastParticiple": "driven",
+    "translation": "водить",
+    "incorrectOptions": {
+      "pastSimple": ["drived", "drives"],
+      "pastParticiple": ["drove", "drived"]
+    }
+  },
+  {
+    "id": 25,
+    "infinitive": "eat",
+    "pastSimple": "ate",
+    "pastParticiple": "eaten",
+    "translation": "есть",
+    "incorrectOptions": {
+      "pastSimple": ["eated", "eats"],
+      "pastParticiple": ["ate", "eated"]
+    }
+  },
+  {
+    "id": 26,
+    "infinitive": "fall",
+    "pastSimple": "fell",
+    "pastParticiple": "fallen",
+    "translation": "падать",
+    "incorrectOptions": {
+      "pastSimple": ["falled", "falls"],
+      "pastParticiple": ["fell", "falled"]
+    }
+  },
+  {
+    "id": 27,
+    "infinitive": "forget",
+    "pastSimple": "forgot",
+    "pastParticiple": "forgotten",
+    "translation": "забывать",
+    "incorrectOptions": {
+      "pastSimple": ["forgeted", "forgets"],
+      "pastParticiple": ["forgot", "forgeted"]
+    }
+  },
+  {
+    "id": 28,
+    "infinitive": "give",
+    "pastSimple": "gave",
+    "pastParticiple": "given",
+    "translation": "давать",
+    "incorrectOptions": {
+      "pastSimple": ["gived", "gives"],
+      "pastParticiple": ["gave", "gived"]
+    }
+  },
+  {
+    "id": 29,
+    "infinitive": "hear",
+    "pastSimple": "heard",
+    "pastParticiple": "heard",
+    "translation": "слышать",
+    "incorrectOptions": {
+      "pastSimple": ["heared", "hears"],
+      "pastParticiple": ["heared", "hears"]
+    }
+  },
+  {
+    "id": 30,
+    "infinitive": "hide",
+    "pastSimple": "hid",
+    "pastParticiple": "hidden",
+    "translation": "прятать",
+    "incorrectOptions": {
+      "pastSimple": ["hided", "hides"],
+      "pastParticiple": ["hid", "hided"]
+    }
+  },
+  {
+    "id": 31,
+    "infinitive": "keep",
+    "pastSimple": "kept",
+    "pastParticiple": "kept",
+    "translation": "хранить",
+    "incorrectOptions": {
+      "pastSimple": ["keeped", "keeps"],
+      "pastParticiple": ["keeped", "keeps"]
+    }
+  },
+  {
+    "id": 32,
+    "infinitive": "lose",
+    "pastSimple": "lost",
+    "pastParticiple": "lost",
+    "translation": "терять",
+    "incorrectOptions": {
+      "pastSimple": ["losed", "loses"],
+      "pastParticiple": ["losed", "loses"]
+    }
+  },
+  {
+    "id": 33,
+    "infinitive": "meet",
+    "pastSimple": "met",
+    "pastParticiple": "met",
+    "translation": "встречать",
+    "incorrectOptions": {
+      "pastSimple": ["meeted", "meets"],
+      "pastParticiple": ["meeted", "meets"]
+    }
+  },
+  {
+    "id": 34,
+    "infinitive": "pay",
+    "pastSimple": "paid",
+    "pastParticiple": "paid",
+    "translation": "платить",
+    "incorrectOptions": {
+      "pastSimple": ["payed", "pays"],
+      "pastParticiple": ["payed", "pays"]
+    }
+  },
+  {
+    "id": 35,
+    "infinitive": "read",
+    "pastSimple": "read",
+    "pastParticiple": "read",
+    "translation": "читать",
+    "incorrectOptions": {
+      "pastSimple": ["readed", "reads"],
+      "pastParticiple": ["readed", "reads"]
+    }
+  },
+  {
+    "id": 36,
+    "infinitive": "ride",
+    "pastSimple": "rode",
+    "pastParticiple": "ridden",
+    "translation": "ехать верхом",
+    "incorrectOptions": {
+      "pastSimple": ["rided", "rides"],
+      "pastParticiple": ["rode", "rided"]
+    }
+  },
+  {
+    "id": 37,
+    "infinitive": "ring",
+    "pastSimple": "rang",
+    "pastParticiple": "rung",
+    "translation": "звонить",
+    "incorrectOptions": {
+      "pastSimple": ["ringed", "rings"],
+      "pastParticiple": ["rang", "ringed"]
+    }
+  },
+  {
+    "id": 38,
+    "infinitive": "run",
+    "pastSimple": "ran",
+    "pastParticiple": "run",
+    "translation": "бежать",
+    "incorrectOptions": {
+      "pastSimple": ["runned", "runs"],
+      "pastParticiple": ["ran", "runned"]
+    }
+  },
+  {
+    "id": 39,
+    "infinitive": "sing",
+    "pastSimple": "sang",
+    "pastParticiple": "sung",
+    "translation": "петь",
+    "incorrectOptions": {
+      "pastSimple": ["singed", "sings"],
+      "pastParticiple": ["sang", "singed"]
+    }
+  },
+  {
+    "id": 40,
+    "infinitive": "sit",
+    "pastSimple": "sat",
+    "pastParticiple": "sat",
+    "translation": "сидеть",
+    "incorrectOptions": {
+      "pastSimple": ["sitted", "sits"],
+      "pastParticiple": ["sitted", "sits"]
+    }
+  },
+  {
+    "id": 41,
+    "infinitive": "sleep",
+    "pastSimple": "slept",
+    "pastParticiple": "slept",
+    "translation": "спать",
+    "incorrectOptions": {
+      "pastSimple": ["sleeped", "sleeps"],
+      "pastParticiple": ["sleeped", "sleeps"]
+    }
+  },
+  {
+    "id": 42,
+    "infinitive": "speak",
+    "pastSimple": "spoke",
+    "pastParticiple": "spoken",
+    "translation": "говорить",
+    "incorrectOptions": {
+      "pastSimple": ["speaked", "speaks"],
+      "pastParticiple": ["spoke", "speaked"]
+    }
+  },
+  {
+    "id": 43,
+    "infinitive": "spend",
+    "pastSimple": "spent",
+    "pastParticiple": "spent",
+    "translation": "тратить",
+    "incorrectOptions": {
+      "pastSimple": ["spended", "spends"],
+      "pastParticiple": ["spended", "spends"]
+    }
+  },
+  {
+    "id": 44,
+    "infinitive": "stand",
+    "pastSimple": "stood",
+    "pastParticiple": "stood",
+    "translation": "стоять",
+    "incorrectOptions": {
+      "pastSimple": ["standed", "stands"],
+      "pastParticiple": ["standed", "stands"]
+    }
+  },
+  {
+    "id": 45,
+    "infinitive": "swim",
+    "pastSimple": "swam",
+    "pastParticiple": "swum",
+    "translation": "плавать",
+    "incorrectOptions": {
+      "pastSimple": ["swimed", "swims"],
+      "pastParticiple": ["swam", "swimed"]
+    }
+  },
+  {
+    "id": 46,
+    "infinitive": "teach",
+    "pastSimple": "taught",
+    "pastParticiple": "taught",
+    "translation": "учить",
+    "incorrectOptions": {
+      "pastSimple": ["teached", "teaches"],
+      "pastParticiple": ["teached", "teaches"]
+    }
+  },
+  {
+    "id": 47,
+    "infinitive": "throw",
+    "pastSimple": "threw",
+    "pastParticiple": "thrown",
+    "translation": "бросать",
+    "incorrectOptions": {
+      "pastSimple": ["throwed", "throws"],
+      "pastParticiple": ["threw", "throwed"]
+    }
+  },
+  {
+    "id": 48,
+    "infinitive": "understand",
+    "pastSimple": "understood",
+    "pastParticiple": "understood",
+    "translation": "понимать",
+    "incorrectOptions": {
+      "pastSimple": ["understanded", "understands"],
+      "pastParticiple": ["understanded", "understands"]
+    }
+  },
+  {
+    "id": 49,
+    "infinitive": "wake",
+    "pastSimple": "woke",
+    "pastParticiple": "woken",
+    "translation": "просыпаться",
+    "incorrectOptions": {
+      "pastSimple": ["waked", "wakes"],
+      "pastParticiple": ["woke", "waked"]
+    }
+  },
+  {
+    "id": 50,
+    "infinitive": "wear",
+    "pastSimple": "wore",
+    "pastParticiple": "worn",
+    "translation": "носить",
+    "incorrectOptions": {
+      "pastSimple": ["weared", "wears"],
+      "pastParticiple": ["wore", "weared"]
+    }
   }
 ]
