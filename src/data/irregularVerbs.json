@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "infinitive": "be",
+    "pastSimple": "was/were",
+    "pastParticiple": "been",
+    "translation": "быть",
+    "incorrectOptions": {
+      "pastSimple": ["beed", "been"],
+      "pastParticiple": ["was", "were"]
+    }
+  },
+  {
+    "id": 2,
+    "infinitive": "have",
+    "pastSimple": "had",
+    "pastParticiple": "had",
+    "translation": "иметь",
+    "incorrectOptions": {
+      "pastSimple": ["haved", "has"],
+      "pastParticiple": ["haved", "has"]
+    }
+  },
+  {
+    "id": 3,
+    "infinitive": "do",
+    "pastSimple": "did",
+    "pastParticiple": "done",
+    "translation": "делать",
+    "incorrectOptions": {
+      "pastSimple": ["doed", "does"],
+      "pastParticiple": ["did", "doed"]
+    }
+  },
+  {
+    "id": 4,
+    "infinitive": "go",
+    "pastSimple": "went",
+    "pastParticiple": "gone",
+    "translation": "идти",
+    "incorrectOptions": {
+      "pastSimple": ["goed", "goes"],
+      "pastParticiple": ["went", "goed"]
+    }
+  },
+  {
+    "id": 5,
+    "infinitive": "see",
+    "pastSimple": "saw",
+    "pastParticiple": "seen",
+    "translation": "видеть",
+    "incorrectOptions": {
+      "pastSimple": ["seed", "sees"],
+      "pastParticiple": ["saw", "seed"]
+    }
+  },
+  {
+    "id": 6,
+    "infinitive": "come",
+    "pastSimple": "came",
+    "pastParticiple": "come",
+    "translation": "приходить",
+    "incorrectOptions": {
+      "pastSimple": ["comed", "comes"],
+      "pastParticiple": ["came", "comed"]
+    }
+  },
+  {
+    "id": 7,
+    "infinitive": "take",
+    "pastSimple": "took",
+    "pastParticiple": "taken",
+    "translation": "брать",
+    "incorrectOptions": {
+      "pastSimple": ["taked", "takes"],
+      "pastParticiple": ["took", "taked"]
+    }
+  },
+  {
+    "id": 8,
+    "infinitive": "get",
+    "pastSimple": "got",
+    "pastParticiple": "gotten",
+    "translation": "получать",
+    "incorrectOptions": {
+      "pastSimple": ["getted", "gets"],
+      "pastParticiple": ["got", "getted"]
+    }
+  },
+  {
+    "id": 9,
+    "infinitive": "make",
+    "pastSimple": "made",
+    "pastParticiple": "made",
+    "translation": "делать",
+    "incorrectOptions": {
+      "pastSimple": ["maked", "makes"],
+      "pastParticiple": ["maked", "makes"]
+    }
+  },
+  {
+    "id": 10,
+    "infinitive": "know",
+    "pastSimple": "knew",
+    "pastParticiple": "known",
+    "translation": "знать",
+    "incorrectOptions": {
+      "pastSimple": ["knowed", "knows"],
+      "pastParticiple": ["knew", "knowed"]
+    }
+  },
+  {
+    "id": 11,
+    "infinitive": "think",
+    "pastSimple": "thought",
+    "pastParticiple": "thought",
+    "translation": "думать",
+    "incorrectOptions": {
+      "pastSimple": ["thinked", "thinks"],
+      "pastParticiple": ["thinked", "thinks"]
+    }
+  },
+  {
+    "id": 12,
+    "infinitive": "say",
+    "pastSimple": "said",
+    "pastParticiple": "said",
+    "translation": "говорить",
+    "incorrectOptions": {
+      "pastSimple": ["sayed", "says"],
+      "pastParticiple": ["sayed", "says"]
+    }
+  },
+  {
+    "id": 13,
+    "infinitive": "find",
+    "pastSimple": "found",
+    "pastParticiple": "found",
+    "translation": "находить",
+    "incorrectOptions": {
+      "pastSimple": ["finded", "finds"],
+      "pastParticiple": ["finded", "finds"]
+    }
+  },
+  {
+    "id": 14,
+    "infinitive": "tell",
+    "pastSimple": "told",
+    "pastParticiple": "told",
+    "translation": "рассказывать",
+    "incorrectOptions": {
+      "pastSimple": ["telled", "tells"],
+      "pastParticiple": ["telled", "tells"]
+    }
+  },
+  {
+    "id": 15,
+    "infinitive": "become",
+    "pastSimple": "became",
+    "pastParticiple": "become",
+    "translation": "становиться",
+    "incorrectOptions": {
+      "pastSimple": ["becomed", "becomes"],
+      "pastParticiple": ["became", "becomed"]
+    }
+  },
+  {
+    "id": 16,
+    "infinitive": "show",
+    "pastSimple": "showed",
+    "pastParticiple": "shown",
+    "translation": "показывать",
+    "incorrectOptions": {
+      "pastSimple": ["showed", "shows"],
+      "pastParticiple": ["showed", "shows"]
+    }
+  },
+  {
+    "id": 17,
+    "infinitive": "leave",
+    "pastSimple": "left",
+    "pastParticiple": "left",
+    "translation": "оставлять",
+    "incorrectOptions": {
+      "pastSimple": ["leaved", "leaves"],
+      "pastParticiple": ["leaved", "leaves"]
+    }
+  },
+  {
+    "id": 18,
+    "infinitive": "feel",
+    "pastSimple": "felt",
+    "pastParticiple": "felt",
+    "translation": "чувствовать",
+    "incorrectOptions": {
+      "pastSimple": ["feeld", "feels"],
+      "pastParticiple": ["feeld", "feels"]
+    }
+  },
+  {
+    "id": 19,
+    "infinitive": "put",
+    "pastSimple": "put",
+    "pastParticiple": "put",
+    "translation": "класть",
+    "incorrectOptions": {
+      "pastSimple": ["puted", "puts"],
+      "pastParticiple": ["puted", "puts"]
+    }
+  },
+  {
+    "id": 20,
+    "infinitive": "bring",
+    "pastSimple": "brought",
+    "pastParticiple": "brought",
+    "translation": "приносить",
+    "incorrectOptions": {
+      "pastSimple": ["bringed", "brings"],
+      "pastParticiple": ["bringed", "brings"]
+    }
+  }
+]
