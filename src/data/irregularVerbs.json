@@ -5,9 +5,20 @@
     "pastSimple": "was/were",
     "pastParticiple": "been",
     "translation": "быть",
+    "examples": {
+      "infinitive": "I want to be a teacher.",
+      "pastSimple": "I was at home yesterday.",
+      "pastParticiple": "I have been to Paris."
+    },
     "incorrectOptions": {
-      "pastSimple": ["beed", "been"],
-      "pastParticiple": ["was", "were"]
+      "pastSimple": [
+        "beed",
+        "been"
+      ],
+      "pastParticiple": [
+        "was",
+        "were"
+      ]
     }
   },
   {
@@ -16,9 +27,20 @@
     "pastSimple": "had",
     "pastParticiple": "had",
     "translation": "иметь",
+    "examples": {
+      "infinitive": "I have a car.",
+      "pastSimple": "I had breakfast at 8 AM.",
+      "pastParticiple": "I have had this car for 5 years."
+    },
     "incorrectOptions": {
-      "pastSimple": ["haved", "has"],
-      "pastParticiple": ["haved", "has"]
+      "pastSimple": [
+        "haved",
+        "has"
+      ],
+      "pastParticiple": [
+        "haved",
+        "has"
+      ]
     }
   },
   {
@@ -27,9 +49,20 @@
     "pastSimple": "did",
     "pastParticiple": "done",
     "translation": "делать",
+    "examples": {
+      "infinitive": "I do my homework every day.",
+      "pastSimple": "I did my homework yesterday.",
+      "pastParticiple": "I have done my homework."
+    },
     "incorrectOptions": {
-      "pastSimple": ["doed", "does"],
-      "pastParticiple": ["did", "doed"]
+      "pastSimple": [
+        "doed",
+        "does"
+      ],
+      "pastParticiple": [
+        "did",
+        "doed"
+      ]
     }
   },
   {
@@ -38,9 +71,20 @@
     "pastSimple": "went",
     "pastParticiple": "gone",
     "translation": "идти",
+    "examples": {
+      "infinitive": "I go to school every day.",
+      "pastSimple": "I went to the cinema last week.",
+      "pastParticiple": "I have gone to Paris."
+    },
     "incorrectOptions": {
-      "pastSimple": ["goed", "goes"],
-      "pastParticiple": ["went", "goed"]
+      "pastSimple": [
+        "goed",
+        "goes"
+      ],
+      "pastParticiple": [
+        "went",
+        "goed"
+      ]
     }
   },
   {
@@ -49,9 +93,20 @@
     "pastSimple": "saw",
     "pastParticiple": "seen",
     "translation": "видеть",
+    "examples": {
+      "infinitive": "I see you every day.",
+      "pastSimple": "I saw a movie yesterday.",
+      "pastParticiple": "I have seen this film before."
+    },
     "incorrectOptions": {
-      "pastSimple": ["seed", "sees"],
-      "pastParticiple": ["saw", "seed"]
+      "pastSimple": [
+        "seed",
+        "sees"
+      ],
+      "pastParticiple": [
+        "saw",
+        "seed"
+      ]
     }
   },
   {
@@ -60,9 +115,20 @@
     "pastSimple": "came",
     "pastParticiple": "come",
     "translation": "приходить",
+    "examples": {
+      "infinitive": "I come to work every day.",
+      "pastSimple": "I came home late yesterday.",
+      "pastParticiple": "I have come to visit you."
+    },
     "incorrectOptions": {
-      "pastSimple": ["comed", "comes"],
-      "pastParticiple": ["came", "comed"]
+      "pastSimple": [
+        "comed",
+        "comes"
+      ],
+      "pastParticiple": [
+        "came",
+        "comed"
+      ]
     }
   },
   {
@@ -71,9 +137,20 @@
     "pastSimple": "took",
     "pastParticiple": "taken",
     "translation": "брать",
+    "examples": {
+      "infinitive": "I take the bus to work.",
+      "pastSimple": "I took a photo yesterday.",
+      "pastParticiple": "I have taken many photos."
+    },
     "incorrectOptions": {
-      "pastSimple": ["taked", "takes"],
-      "pastParticiple": ["took", "taked"]
+      "pastSimple": [
+        "taked",
+        "takes"
+      ],
+      "pastParticiple": [
+        "took",
+        "taked"
+      ]
     }
   },
   {
@@ -82,9 +159,20 @@
     "pastSimple": "got",
     "pastParticiple": "gotten",
     "translation": "получать",
+    "examples": {
+      "infinitive": "I get up early every morning.",
+      "pastSimple": "I got a letter yesterday.",
+      "pastParticiple": "I have gotten many letters."
+    },
     "incorrectOptions": {
-      "pastSimple": ["getted", "gets"],
-      "pastParticiple": ["got", "getted"]
+      "pastSimple": [
+        "getted",
+        "gets"
+      ],
+      "pastParticiple": [
+        "got",
+        "getted"
+      ]
     }
   },
   {
@@ -93,9 +181,20 @@
     "pastSimple": "made",
     "pastParticiple": "made",
     "translation": "делать",
+    "examples": {
+      "infinitive": "I make coffee every morning.",
+      "pastSimple": "I made dinner yesterday.",
+      "pastParticiple": "I have made many mistakes."
+    },
     "incorrectOptions": {
-      "pastSimple": ["maked", "makes"],
-      "pastParticiple": ["maked", "makes"]
+      "pastSimple": [
+        "maked",
+        "makes"
+      ],
+      "pastParticiple": [
+        "maked",
+        "makes"
+      ]
     }
   },
   {
@@ -104,9 +203,20 @@
     "pastSimple": "knew",
     "pastParticiple": "known",
     "translation": "знать",
+    "examples": {
+      "infinitive": "I know the answer.",
+      "pastSimple": "I knew him when I was young.",
+      "pastParticiple": "I have known him for years."
+    },
     "incorrectOptions": {
-      "pastSimple": ["knowed", "knows"],
-      "pastParticiple": ["knew", "knowed"]
+      "pastSimple": [
+        "knowed",
+        "knows"
+      ],
+      "pastParticiple": [
+        "knew",
+        "knowed"
+      ]
     }
   },
   {
@@ -116,8 +226,19 @@
     "pastParticiple": "thought",
     "translation": "думать",
     "incorrectOptions": {
-      "pastSimple": ["thinked", "thinks"],
-      "pastParticiple": ["thinked", "thinks"]
+      "pastSimple": [
+        "thinked",
+        "thinks"
+      ],
+      "pastParticiple": [
+        "thinked",
+        "thinks"
+      ]
+    },
+    "examples": {
+      "infinitive": "I think every day.",
+      "pastSimple": "I thought yesterday.",
+      "pastParticiple": "I have thought before."
     }
   },
   {
@@ -127,8 +248,19 @@
     "pastParticiple": "said",
     "translation": "говорить",
     "incorrectOptions": {
-      "pastSimple": ["sayed", "says"],
-      "pastParticiple": ["sayed", "says"]
+      "pastSimple": [
+        "sayed",
+        "says"
+      ],
+      "pastParticiple": [
+        "sayed",
+        "says"
+      ]
+    },
+    "examples": {
+      "infinitive": "I say every day.",
+      "pastSimple": "I said yesterday.",
+      "pastParticiple": "I have said before."
     }
   },
   {
@@ -138,8 +270,19 @@
     "pastParticiple": "found",
     "translation": "находить",
     "incorrectOptions": {
-      "pastSimple": ["finded", "finds"],
-      "pastParticiple": ["finded", "finds"]
+      "pastSimple": [
+        "finded",
+        "finds"
+      ],
+      "pastParticiple": [
+        "finded",
+        "finds"
+      ]
+    },
+    "examples": {
+      "infinitive": "I find every day.",
+      "pastSimple": "I found yesterday.",
+      "pastParticiple": "I have found before."
     }
   },
   {
@@ -149,8 +292,19 @@
     "pastParticiple": "told",
     "translation": "рассказывать",
     "incorrectOptions": {
-      "pastSimple": ["telled", "tells"],
-      "pastParticiple": ["telled", "tells"]
+      "pastSimple": [
+        "telled",
+        "tells"
+      ],
+      "pastParticiple": [
+        "telled",
+        "tells"
+      ]
+    },
+    "examples": {
+      "infinitive": "I tell every day.",
+      "pastSimple": "I told yesterday.",
+      "pastParticiple": "I have told before."
     }
   },
   {
@@ -160,8 +314,19 @@
     "pastParticiple": "become",
     "translation": "становиться",
     "incorrectOptions": {
-      "pastSimple": ["becomed", "becomes"],
-      "pastParticiple": ["became", "becomed"]
+      "pastSimple": [
+        "becomed",
+        "becomes"
+      ],
+      "pastParticiple": [
+        "became",
+        "becomed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I become every day.",
+      "pastSimple": "I became yesterday.",
+      "pastParticiple": "I have become before."
     }
   },
   {
@@ -171,8 +336,19 @@
     "pastParticiple": "shown",
     "translation": "показывать",
     "incorrectOptions": {
-      "pastSimple": ["showed", "shows"],
-      "pastParticiple": ["showed", "shows"]
+      "pastSimple": [
+        "showed",
+        "shows"
+      ],
+      "pastParticiple": [
+        "showed",
+        "shows"
+      ]
+    },
+    "examples": {
+      "infinitive": "I show every day.",
+      "pastSimple": "I showed yesterday.",
+      "pastParticiple": "I have shown before."
     }
   },
   {
@@ -182,8 +358,19 @@
     "pastParticiple": "left",
     "translation": "оставлять",
     "incorrectOptions": {
-      "pastSimple": ["leaved", "leaves"],
-      "pastParticiple": ["leaved", "leaves"]
+      "pastSimple": [
+        "leaved",
+        "leaves"
+      ],
+      "pastParticiple": [
+        "leaved",
+        "leaves"
+      ]
+    },
+    "examples": {
+      "infinitive": "I leave every day.",
+      "pastSimple": "I left yesterday.",
+      "pastParticiple": "I have left before."
     }
   },
   {
@@ -193,8 +380,19 @@
     "pastParticiple": "felt",
     "translation": "чувствовать",
     "incorrectOptions": {
-      "pastSimple": ["feeld", "feels"],
-      "pastParticiple": ["feeld", "feels"]
+      "pastSimple": [
+        "feeld",
+        "feels"
+      ],
+      "pastParticiple": [
+        "feeld",
+        "feels"
+      ]
+    },
+    "examples": {
+      "infinitive": "I feel every day.",
+      "pastSimple": "I felt yesterday.",
+      "pastParticiple": "I have felt before."
     }
   },
   {
@@ -204,8 +402,19 @@
     "pastParticiple": "put",
     "translation": "класть",
     "incorrectOptions": {
-      "pastSimple": ["puted", "puts"],
-      "pastParticiple": ["puted", "puts"]
+      "pastSimple": [
+        "puted",
+        "puts"
+      ],
+      "pastParticiple": [
+        "puted",
+        "puts"
+      ]
+    },
+    "examples": {
+      "infinitive": "I put every day.",
+      "pastSimple": "I put yesterday.",
+      "pastParticiple": "I have put before."
     }
   },
   {
@@ -215,8 +424,19 @@
     "pastParticiple": "brought",
     "translation": "приносить",
     "incorrectOptions": {
-      "pastSimple": ["bringed", "brings"],
-      "pastParticiple": ["bringed", "brings"]
+      "pastSimple": [
+        "bringed",
+        "brings"
+      ],
+      "pastParticiple": [
+        "bringed",
+        "brings"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bring every day.",
+      "pastSimple": "I brought yesterday.",
+      "pastParticiple": "I have brought before."
     }
   },
   {
@@ -226,8 +446,19 @@
     "pastParticiple": "begun",
     "translation": "начинать",
     "incorrectOptions": {
-      "pastSimple": ["begined", "begins"],
-      "pastParticiple": ["began", "begined"]
+      "pastSimple": [
+        "begined",
+        "begins"
+      ],
+      "pastParticiple": [
+        "began",
+        "begined"
+      ]
+    },
+    "examples": {
+      "infinitive": "I begin every day.",
+      "pastSimple": "I began yesterday.",
+      "pastParticiple": "I have begun before."
     }
   },
   {
@@ -237,8 +468,19 @@
     "pastParticiple": "broken",
     "translation": "ломать",
     "incorrectOptions": {
-      "pastSimple": ["breaked", "breaks"],
-      "pastParticiple": ["broke", "breaked"]
+      "pastSimple": [
+        "breaked",
+        "breaks"
+      ],
+      "pastParticiple": [
+        "broke",
+        "breaked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I break every day.",
+      "pastSimple": "I broke yesterday.",
+      "pastParticiple": "I have broken before."
     }
   },
   {
@@ -248,8 +490,19 @@
     "pastParticiple": "chosen",
     "translation": "выбирать",
     "incorrectOptions": {
-      "pastSimple": ["choosed", "chooses"],
-      "pastParticiple": ["chose", "choosed"]
+      "pastSimple": [
+        "choosed",
+        "chooses"
+      ],
+      "pastParticiple": [
+        "chose",
+        "choosed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I choose every day.",
+      "pastSimple": "I chose yesterday.",
+      "pastParticiple": "I have chosen before."
     }
   },
   {
@@ -259,8 +512,19 @@
     "pastParticiple": "driven",
     "translation": "водить",
     "incorrectOptions": {
-      "pastSimple": ["drived", "drives"],
-      "pastParticiple": ["drove", "drived"]
+      "pastSimple": [
+        "drived",
+        "drives"
+      ],
+      "pastParticiple": [
+        "drove",
+        "drived"
+      ]
+    },
+    "examples": {
+      "infinitive": "I drive every day.",
+      "pastSimple": "I drove yesterday.",
+      "pastParticiple": "I have driven before."
     }
   },
   {
@@ -270,8 +534,19 @@
     "pastParticiple": "eaten",
     "translation": "есть",
     "incorrectOptions": {
-      "pastSimple": ["eated", "eats"],
-      "pastParticiple": ["ate", "eated"]
+      "pastSimple": [
+        "eated",
+        "eats"
+      ],
+      "pastParticiple": [
+        "ate",
+        "eated"
+      ]
+    },
+    "examples": {
+      "infinitive": "I eat every day.",
+      "pastSimple": "I ate yesterday.",
+      "pastParticiple": "I have eaten before."
     }
   },
   {
@@ -281,8 +556,19 @@
     "pastParticiple": "fallen",
     "translation": "падать",
     "incorrectOptions": {
-      "pastSimple": ["falled", "falls"],
-      "pastParticiple": ["fell", "falled"]
+      "pastSimple": [
+        "falled",
+        "falls"
+      ],
+      "pastParticiple": [
+        "fell",
+        "falled"
+      ]
+    },
+    "examples": {
+      "infinitive": "I fall every day.",
+      "pastSimple": "I fell yesterday.",
+      "pastParticiple": "I have fallen before."
     }
   },
   {
@@ -292,8 +578,19 @@
     "pastParticiple": "forgotten",
     "translation": "забывать",
     "incorrectOptions": {
-      "pastSimple": ["forgeted", "forgets"],
-      "pastParticiple": ["forgot", "forgeted"]
+      "pastSimple": [
+        "forgeted",
+        "forgets"
+      ],
+      "pastParticiple": [
+        "forgot",
+        "forgeted"
+      ]
+    },
+    "examples": {
+      "infinitive": "I forget every day.",
+      "pastSimple": "I forgot yesterday.",
+      "pastParticiple": "I have forgotten before."
     }
   },
   {
@@ -303,8 +600,19 @@
     "pastParticiple": "given",
     "translation": "давать",
     "incorrectOptions": {
-      "pastSimple": ["gived", "gives"],
-      "pastParticiple": ["gave", "gived"]
+      "pastSimple": [
+        "gived",
+        "gives"
+      ],
+      "pastParticiple": [
+        "gave",
+        "gived"
+      ]
+    },
+    "examples": {
+      "infinitive": "I give every day.",
+      "pastSimple": "I gave yesterday.",
+      "pastParticiple": "I have given before."
     }
   },
   {
@@ -314,8 +622,19 @@
     "pastParticiple": "heard",
     "translation": "слышать",
     "incorrectOptions": {
-      "pastSimple": ["heared", "hears"],
-      "pastParticiple": ["heared", "hears"]
+      "pastSimple": [
+        "heared",
+        "hears"
+      ],
+      "pastParticiple": [
+        "heared",
+        "hears"
+      ]
+    },
+    "examples": {
+      "infinitive": "I hear every day.",
+      "pastSimple": "I heard yesterday.",
+      "pastParticiple": "I have heard before."
     }
   },
   {
@@ -325,8 +644,19 @@
     "pastParticiple": "hidden",
     "translation": "прятать",
     "incorrectOptions": {
-      "pastSimple": ["hided", "hides"],
-      "pastParticiple": ["hid", "hided"]
+      "pastSimple": [
+        "hided",
+        "hides"
+      ],
+      "pastParticiple": [
+        "hid",
+        "hided"
+      ]
+    },
+    "examples": {
+      "infinitive": "I hide every day.",
+      "pastSimple": "I hid yesterday.",
+      "pastParticiple": "I have hidden before."
     }
   },
   {
@@ -336,8 +666,19 @@
     "pastParticiple": "kept",
     "translation": "хранить",
     "incorrectOptions": {
-      "pastSimple": ["keeped", "keeps"],
-      "pastParticiple": ["keeped", "keeps"]
+      "pastSimple": [
+        "keeped",
+        "keeps"
+      ],
+      "pastParticiple": [
+        "keeped",
+        "keeps"
+      ]
+    },
+    "examples": {
+      "infinitive": "I keep every day.",
+      "pastSimple": "I kept yesterday.",
+      "pastParticiple": "I have kept before."
     }
   },
   {
@@ -347,8 +688,19 @@
     "pastParticiple": "lost",
     "translation": "терять",
     "incorrectOptions": {
-      "pastSimple": ["losed", "loses"],
-      "pastParticiple": ["losed", "loses"]
+      "pastSimple": [
+        "losed",
+        "loses"
+      ],
+      "pastParticiple": [
+        "losed",
+        "loses"
+      ]
+    },
+    "examples": {
+      "infinitive": "I lose every day.",
+      "pastSimple": "I lost yesterday.",
+      "pastParticiple": "I have lost before."
     }
   },
   {
@@ -358,8 +710,19 @@
     "pastParticiple": "met",
     "translation": "встречать",
     "incorrectOptions": {
-      "pastSimple": ["meeted", "meets"],
-      "pastParticiple": ["meeted", "meets"]
+      "pastSimple": [
+        "meeted",
+        "meets"
+      ],
+      "pastParticiple": [
+        "meeted",
+        "meets"
+      ]
+    },
+    "examples": {
+      "infinitive": "I meet every day.",
+      "pastSimple": "I met yesterday.",
+      "pastParticiple": "I have met before."
     }
   },
   {
@@ -369,8 +732,19 @@
     "pastParticiple": "paid",
     "translation": "платить",
     "incorrectOptions": {
-      "pastSimple": ["payed", "pays"],
-      "pastParticiple": ["payed", "pays"]
+      "pastSimple": [
+        "payed",
+        "pays"
+      ],
+      "pastParticiple": [
+        "payed",
+        "pays"
+      ]
+    },
+    "examples": {
+      "infinitive": "I pay every day.",
+      "pastSimple": "I paid yesterday.",
+      "pastParticiple": "I have paid before."
     }
   },
   {
@@ -380,8 +754,19 @@
     "pastParticiple": "read",
     "translation": "читать",
     "incorrectOptions": {
-      "pastSimple": ["readed", "reads"],
-      "pastParticiple": ["readed", "reads"]
+      "pastSimple": [
+        "readed",
+        "reads"
+      ],
+      "pastParticiple": [
+        "readed",
+        "reads"
+      ]
+    },
+    "examples": {
+      "infinitive": "I read every day.",
+      "pastSimple": "I read yesterday.",
+      "pastParticiple": "I have read before."
     }
   },
   {
@@ -391,8 +776,19 @@
     "pastParticiple": "ridden",
     "translation": "ехать верхом",
     "incorrectOptions": {
-      "pastSimple": ["rided", "rides"],
-      "pastParticiple": ["rode", "rided"]
+      "pastSimple": [
+        "rided",
+        "rides"
+      ],
+      "pastParticiple": [
+        "rode",
+        "rided"
+      ]
+    },
+    "examples": {
+      "infinitive": "I ride every day.",
+      "pastSimple": "I rode yesterday.",
+      "pastParticiple": "I have ridden before."
     }
   },
   {
@@ -402,8 +798,19 @@
     "pastParticiple": "rung",
     "translation": "звонить",
     "incorrectOptions": {
-      "pastSimple": ["ringed", "rings"],
-      "pastParticiple": ["rang", "ringed"]
+      "pastSimple": [
+        "ringed",
+        "rings"
+      ],
+      "pastParticiple": [
+        "rang",
+        "ringed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I ring every day.",
+      "pastSimple": "I rang yesterday.",
+      "pastParticiple": "I have rung before."
     }
   },
   {
@@ -413,8 +820,19 @@
     "pastParticiple": "run",
     "translation": "бежать",
     "incorrectOptions": {
-      "pastSimple": ["runned", "runs"],
-      "pastParticiple": ["ran", "runned"]
+      "pastSimple": [
+        "runned",
+        "runs"
+      ],
+      "pastParticiple": [
+        "ran",
+        "runned"
+      ]
+    },
+    "examples": {
+      "infinitive": "I run every day.",
+      "pastSimple": "I ran yesterday.",
+      "pastParticiple": "I have run before."
     }
   },
   {
@@ -424,8 +842,19 @@
     "pastParticiple": "sung",
     "translation": "петь",
     "incorrectOptions": {
-      "pastSimple": ["singed", "sings"],
-      "pastParticiple": ["sang", "singed"]
+      "pastSimple": [
+        "singed",
+        "sings"
+      ],
+      "pastParticiple": [
+        "sang",
+        "singed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I sing every day.",
+      "pastSimple": "I sang yesterday.",
+      "pastParticiple": "I have sung before."
     }
   },
   {
@@ -435,8 +864,19 @@
     "pastParticiple": "sat",
     "translation": "сидеть",
     "incorrectOptions": {
-      "pastSimple": ["sitted", "sits"],
-      "pastParticiple": ["sitted", "sits"]
+      "pastSimple": [
+        "sitted",
+        "sits"
+      ],
+      "pastParticiple": [
+        "sitted",
+        "sits"
+      ]
+    },
+    "examples": {
+      "infinitive": "I sit every day.",
+      "pastSimple": "I sat yesterday.",
+      "pastParticiple": "I have sat before."
     }
   },
   {
@@ -446,8 +886,19 @@
     "pastParticiple": "slept",
     "translation": "спать",
     "incorrectOptions": {
-      "pastSimple": ["sleeped", "sleeps"],
-      "pastParticiple": ["sleeped", "sleeps"]
+      "pastSimple": [
+        "sleeped",
+        "sleeps"
+      ],
+      "pastParticiple": [
+        "sleeped",
+        "sleeps"
+      ]
+    },
+    "examples": {
+      "infinitive": "I sleep every day.",
+      "pastSimple": "I slept yesterday.",
+      "pastParticiple": "I have slept before."
     }
   },
   {
@@ -457,8 +908,19 @@
     "pastParticiple": "spoken",
     "translation": "говорить",
     "incorrectOptions": {
-      "pastSimple": ["speaked", "speaks"],
-      "pastParticiple": ["spoke", "speaked"]
+      "pastSimple": [
+        "speaked",
+        "speaks"
+      ],
+      "pastParticiple": [
+        "spoke",
+        "speaked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I speak every day.",
+      "pastSimple": "I spoke yesterday.",
+      "pastParticiple": "I have spoken before."
     }
   },
   {
@@ -468,8 +930,19 @@
     "pastParticiple": "spent",
     "translation": "тратить",
     "incorrectOptions": {
-      "pastSimple": ["spended", "spends"],
-      "pastParticiple": ["spended", "spends"]
+      "pastSimple": [
+        "spended",
+        "spends"
+      ],
+      "pastParticiple": [
+        "spended",
+        "spends"
+      ]
+    },
+    "examples": {
+      "infinitive": "I spend every day.",
+      "pastSimple": "I spent yesterday.",
+      "pastParticiple": "I have spent before."
     }
   },
   {
@@ -479,8 +952,19 @@
     "pastParticiple": "stood",
     "translation": "стоять",
     "incorrectOptions": {
-      "pastSimple": ["standed", "stands"],
-      "pastParticiple": ["standed", "stands"]
+      "pastSimple": [
+        "standed",
+        "stands"
+      ],
+      "pastParticiple": [
+        "standed",
+        "stands"
+      ]
+    },
+    "examples": {
+      "infinitive": "I stand every day.",
+      "pastSimple": "I stood yesterday.",
+      "pastParticiple": "I have stood before."
     }
   },
   {
@@ -490,8 +974,19 @@
     "pastParticiple": "swum",
     "translation": "плавать",
     "incorrectOptions": {
-      "pastSimple": ["swimed", "swims"],
-      "pastParticiple": ["swam", "swimed"]
+      "pastSimple": [
+        "swimed",
+        "swims"
+      ],
+      "pastParticiple": [
+        "swam",
+        "swimed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I swim every day.",
+      "pastSimple": "I swam yesterday.",
+      "pastParticiple": "I have swum before."
     }
   },
   {
@@ -501,8 +996,19 @@
     "pastParticiple": "taught",
     "translation": "учить",
     "incorrectOptions": {
-      "pastSimple": ["teached", "teaches"],
-      "pastParticiple": ["teached", "teaches"]
+      "pastSimple": [
+        "teached",
+        "teaches"
+      ],
+      "pastParticiple": [
+        "teached",
+        "teaches"
+      ]
+    },
+    "examples": {
+      "infinitive": "I teach every day.",
+      "pastSimple": "I taught yesterday.",
+      "pastParticiple": "I have taught before."
     }
   },
   {
@@ -512,8 +1018,19 @@
     "pastParticiple": "thrown",
     "translation": "бросать",
     "incorrectOptions": {
-      "pastSimple": ["throwed", "throws"],
-      "pastParticiple": ["threw", "throwed"]
+      "pastSimple": [
+        "throwed",
+        "throws"
+      ],
+      "pastParticiple": [
+        "threw",
+        "throwed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I throw every day.",
+      "pastSimple": "I threw yesterday.",
+      "pastParticiple": "I have thrown before."
     }
   },
   {
@@ -523,8 +1040,19 @@
     "pastParticiple": "understood",
     "translation": "понимать",
     "incorrectOptions": {
-      "pastSimple": ["understanded", "understands"],
-      "pastParticiple": ["understanded", "understands"]
+      "pastSimple": [
+        "understanded",
+        "understands"
+      ],
+      "pastParticiple": [
+        "understanded",
+        "understands"
+      ]
+    },
+    "examples": {
+      "infinitive": "I understand every day.",
+      "pastSimple": "I understood yesterday.",
+      "pastParticiple": "I have understood before."
     }
   },
   {
@@ -534,8 +1062,19 @@
     "pastParticiple": "woken",
     "translation": "просыпаться",
     "incorrectOptions": {
-      "pastSimple": ["waked", "wakes"],
-      "pastParticiple": ["woke", "waked"]
+      "pastSimple": [
+        "waked",
+        "wakes"
+      ],
+      "pastParticiple": [
+        "woke",
+        "waked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I wake every day.",
+      "pastSimple": "I woke yesterday.",
+      "pastParticiple": "I have woken before."
     }
   },
   {
@@ -545,8 +1084,19 @@
     "pastParticiple": "worn",
     "translation": "носить",
     "incorrectOptions": {
-      "pastSimple": ["weared", "wears"],
-      "pastParticiple": ["wore", "weared"]
+      "pastSimple": [
+        "weared",
+        "wears"
+      ],
+      "pastParticiple": [
+        "wore",
+        "weared"
+      ]
+    },
+    "examples": {
+      "infinitive": "I wear every day.",
+      "pastSimple": "I wore yesterday.",
+      "pastParticiple": "I have worn before."
     }
   }
 ]

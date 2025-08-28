@@ -12,6 +12,10 @@ export const HomeScreen: React.FC<NavigationProps> = ({ navigation }) => {
     navigation.navigate('Exercise');
   };
 
+  const handleOpenReference = () => {
+    navigation.navigate('Reference');
+  };
+
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView contentContainerStyle={styles.scrollContainer}>
@@ -29,9 +33,15 @@ export const HomeScreen: React.FC<NavigationProps> = ({ navigation }) => {
           </View>
         </View>
 
-        <TouchableOpacity style={styles.startButton} onPress={handleStartExercise}>
-          <Text style={styles.startButtonText}>Start Practice</Text>
-        </TouchableOpacity>
+        <View style={styles.buttonsContainer}>
+          <TouchableOpacity style={styles.startButton} onPress={handleStartExercise}>
+            <Text style={styles.startButtonText}>Start Practice</Text>
+          </TouchableOpacity>
+          
+          <TouchableOpacity style={styles.referenceButton} onPress={handleOpenReference}>
+            <Text style={styles.referenceButtonText}>📚 Verb reference book</Text>
+          </TouchableOpacity>
+        </View>
 
         <View style={styles.featuresContainer}>
           <Text style={styles.featuresTitle}>What you'll practice:</Text>
@@ -119,13 +129,28 @@ const styles = StyleSheet.create({
     color: '#666',
     textAlign: 'center',
   },
+  buttonsContainer: {
+    marginBottom: 40,
+  },
   startButton: {
     backgroundColor: '#007bff',
     paddingVertical: 18,
     paddingHorizontal: 32,
     borderRadius: 16,
     alignItems: 'center',
-    marginBottom: 40,
+    marginBottom: 16,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.2,
+    shadowRadius: 12,
+    elevation: 6,
+  },
+  referenceButton: {
+    backgroundColor: '#28a745',
+    paddingVertical: 18,
+    paddingHorizontal: 32,
+    borderRadius: 16,
+    alignItems: 'center',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.2,
@@ -133,6 +158,11 @@ const styles = StyleSheet.create({
     elevation: 6,
   },
   startButtonText: {
+    color: '#ffffff',
+    fontSize: 18,
+    fontWeight: '600',
+  },
+  referenceButtonText: {
     color: '#ffffff',
     fontSize: 18,
     fontWeight: '600',

@@ -4,6 +4,11 @@ export interface IrregularVerb {
   pastSimple: string;
   pastParticiple: string;
   translation: string;
+  examples: {
+    infinitive: string;
+    pastSimple: string;
+    pastParticiple: string;
+  };
   incorrectOptions: {
     pastSimple: string[];
     pastParticiple: string[];
