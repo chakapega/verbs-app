@@ -12,6 +12,7 @@ import {
 import { IrregularVerb } from '../types/verbs';
 import { NavigationProps } from '../types/navigation';
 import irregularVerbsData from '../data/irregularVerbs.json';
+import { AudioPlayer } from '../components/AudioPlayer';
 
 interface ReferenceScreenProps extends NavigationProps {
   route: any;
@@ -118,7 +119,14 @@ export const ReferenceScreen: React.FC<ReferenceScreenProps> = ({ navigation }) 
             {selectedVerb && (
               <>
                 <View style={styles.modalHeader}>
-                  <Text style={styles.modalTitle}>{selectedVerb.infinitive}</Text>
+                  <View style={styles.titleContainer}>
+                    <Text style={styles.modalTitle}>{selectedVerb.infinitive}</Text>
+                    <AudioPlayer 
+                      text={selectedVerb.infinitive} 
+                      size="medium" 
+                      showText={false}
+                    />
+                  </View>
                   <Text style={styles.modalTranslation}>{selectedVerb.translation}</Text>
                   <TouchableOpacity onPress={closeModal} style={styles.closeButton}>
                     <Text style={styles.closeButtonText}>✕</Text>
@@ -146,15 +154,36 @@ export const ReferenceScreen: React.FC<ReferenceScreenProps> = ({ navigation }) 
                     <View style={styles.formsGrid}>
                       <View style={styles.formCard}>
                         <Text style={styles.formCardLabel}>Infinitive</Text>
-                        <Text style={styles.formCardValue}>{selectedVerb.infinitive}</Text>
+                        <View style={styles.formCardContent}>
+                          <Text style={styles.formCardValue}>{selectedVerb.infinitive}</Text>
+                          <AudioPlayer 
+                            text={selectedVerb.infinitive} 
+                            size="small" 
+                            showText={false}
+                          />
+                        </View>
                       </View>
                       <View style={styles.formCard}>
                         <Text style={styles.formCardLabel}>Past Simple</Text>
-                        <Text style={styles.formCardValue}>{selectedVerb.pastSimple}</Text>
+                        <View style={styles.formCardContent}>
+                          <Text style={styles.formCardValue}>{selectedVerb.pastSimple}</Text>
+                          <AudioPlayer 
+                            text={selectedVerb.pastSimple} 
+                            size="small" 
+                            showText={false}
+                          />
+                        </View>
                       </View>
                       <View style={styles.formCard}>
                         <Text style={styles.formCardLabel}>Past Participle</Text>
-                        <Text style={styles.formCardValue}>{selectedVerb.pastParticiple}</Text>
+                        <View style={styles.formCardContent}>
+                          <Text style={styles.formCardValue}>{selectedVerb.pastParticiple}</Text>
+                          <AudioPlayer 
+                            text={selectedVerb.pastParticiple} 
+                            size="small" 
+                            showText={false}
+                          />
+                        </View>
                       </View>
                     </View>
                   </View>
@@ -292,11 +321,17 @@ const styles = StyleSheet.create({
     borderBottomColor: '#e9ecef',
     position: 'relative',
   },
+  titleContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 12,
+    marginBottom: 8,
+  },
   modalTitle: {
     fontSize: 28,
     fontWeight: '700',
     color: '#1a1a1a',
-    marginBottom: 8,
     textAlign: 'center',
   },
   modalTranslation: {
@@ -361,6 +396,10 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: 'center',
     marginHorizontal: 4,
+  },
+  formCardContent: {
+    alignItems: 'center',
+    gap: 8,
   },
   formCardLabel: {
     fontSize: 12,

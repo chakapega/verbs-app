@@ -41,6 +41,10 @@ export const HomeScreen: React.FC<NavigationProps> = ({ navigation }) => {
           <TouchableOpacity style={styles.referenceButton} onPress={handleOpenReference}>
             <Text style={styles.referenceButtonText}>📚 Verb reference book</Text>
           </TouchableOpacity>
+
+          <TouchableOpacity style={styles.audioSettingsButton} onPress={() => navigation.navigate('AudioSettings')}>
+            <Text style={styles.audioSettingsButtonText}>🔊 Audio Settings</Text>
+          </TouchableOpacity>
         </View>
 
         <View style={styles.featuresContainer}>
@@ -163,6 +167,24 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   referenceButtonText: {
+    color: '#ffffff',
+    fontSize: 18,
+    fontWeight: '600',
+  },
+  audioSettingsButton: {
+    backgroundColor: '#ff6b35',
+    paddingVertical: 18,
+    paddingHorizontal: 32,
+    borderRadius: 16,
+    alignItems: 'center',
+    marginTop: 8,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.2,
+    shadowRadius: 12,
+    elevation: 6,
+  },
+  audioSettingsButtonText: {
     color: '#ffffff',
     fontSize: 18,
     fontWeight: '600',

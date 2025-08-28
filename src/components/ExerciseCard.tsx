@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { Exercise } from '../types/verbs';
+import { AudioPlayer } from './AudioPlayer';
 
 interface ExerciseCardProps {
   exercise: Exercise;
@@ -85,6 +86,14 @@ export const ExerciseCard: React.FC<ExerciseCardProps> = ({ exercise, onAnswer, 
             <Text style={styles.verbTranslation}> ({exercise.verb.translation})</Text>
             ?
           </Text>
+          <View style={styles.audioContainer}>
+            <AudioPlayer 
+              text={exercise.verb.infinitive} 
+              size="small" 
+              showText={false}
+            />
+            <Text style={styles.audioLabel}>Listen</Text>
+          </View>
         </View>
         <Text style={styles.verbInfo}>
           {exercise.type === 'pastSimple' ? 'Past Simple' : 'Past Participle'}
@@ -152,6 +161,18 @@ const styles = StyleSheet.create({
     color: '#1a1a1a',
     textAlign: 'center',
     lineHeight: 28,
+  },
+  audioContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 12,
+    gap: 8,
+  },
+  audioLabel: {
+    fontSize: 14,
+    color: '#666',
+    fontStyle: 'italic',
   },
   verbInQuestion: {
     color: '#007bff',
