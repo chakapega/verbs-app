@@ -1098,5 +1098,1105 @@
       "pastSimple": "I wore yesterday.",
       "pastParticiple": "I have worn before."
     }
+  },
+  {
+    "id": 51,
+    "infinitive": "write",
+    "pastSimple": "wrote",
+    "pastParticiple": "written",
+    "translation": "писать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "writed",
+        "writes"
+      ],
+      "pastParticiple": [
+        "wrote",
+        "writed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I write every day.",
+      "pastSimple": "I wrote a letter yesterday.",
+      "pastParticiple": "I have written many books."
+    }
+  },
+  {
+    "id": 52,
+    "infinitive": "speak",
+    "pastSimple": "spoke",
+    "pastParticiple": "spoken",
+    "translation": "говорить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "speaked",
+        "speaks"
+      ],
+      "pastParticiple": [
+        "spoke",
+        "speaked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I speak English every day.",
+      "pastSimple": "I spoke to him yesterday.",
+      "pastParticiple": "I have spoken to many people."
+    }
+  },
+  {
+    "id": 53,
+    "infinitive": "steal",
+    "pastSimple": "stole",
+    "pastParticiple": "stolen",
+    "translation": "красть",
+    "incorrectOptions": {
+      "pastSimple": [
+        "stealed",
+        "steals"
+      ],
+      "pastParticiple": [
+        "stole",
+        "stealed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I never steal anything.",
+      "pastSimple": "Someone stole my wallet yesterday.",
+      "pastParticiple": "My wallet has been stolen."
+    }
+  },
+  {
+    "id": 54,
+    "infinitive": "swear",
+    "pastSimple": "swore",
+    "pastParticiple": "sworn",
+    "translation": "клясться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "swearned",
+        "swears"
+      ],
+      "pastParticiple": [
+        "swore",
+        "swearned"
+      ]
+    },
+    "examples": {
+      "infinitive": "I swear to tell the truth.",
+      "pastSimple": "I swore I would never lie again.",
+      "pastParticiple": "I have sworn to keep this secret."
+    }
+  },
+  {
+    "id": 55,
+    "infinitive": "tear",
+    "pastSimple": "tore",
+    "pastParticiple": "torn",
+    "translation": "рвать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "teared",
+        "tears"
+      ],
+      "pastParticiple": [
+        "tore",
+        "teared"
+      ]
+    },
+    "examples": {
+      "infinitive": "I tear paper carefully.",
+      "pastSimple": "I tore my shirt yesterday.",
+      "pastParticiple": "My shirt has been torn."
+    }
+  },
+  {
+    "id": 56,
+    "infinitive": "weave",
+    "pastSimple": "wove",
+    "pastParticiple": "woven",
+    "translation": "ткать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "weaved",
+        "weaves"
+      ],
+      "pastParticiple": [
+        "wove",
+        "weaved"
+      ]
+    },
+    "examples": {
+      "infinitive": "I weave fabric every day.",
+      "pastSimple": "I wove a beautiful scarf yesterday.",
+      "pastParticiple": "I have woven many scarves."
+    }
+  },
+  {
+    "id": 57,
+    "infinitive": "strive",
+    "pastSimple": "strove",
+    "pastParticiple": "striven",
+    "translation": "стремиться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "strived",
+        "strives"
+      ],
+      "pastParticiple": [
+        "strove",
+        "strived"
+      ]
+    },
+    "examples": {
+      "infinitive": "I strive for excellence every day.",
+      "pastSimple": "I strove to be the best yesterday.",
+      "pastParticiple": "I have striven for success all my life."
+    }
+  },
+  {
+    "id": 58,
+    "infinitive": "thrive",
+    "pastSimple": "throve",
+    "pastParticiple": "thriven",
+    "translation": "процветать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "thrived",
+        "thrives"
+      ],
+      "pastParticiple": [
+        "throve",
+        "thrived"
+      ]
+    },
+    "examples": {
+      "infinitive": "Plants thrive in sunlight.",
+      "pastSimple": "The business throve last year.",
+      "pastParticiple": "The company has thriven for decades."
+    }
+  },
+  {
+    "id": 59,
+    "infinitive": "arise",
+    "pastSimple": "arose",
+    "pastParticiple": "arisen",
+    "translation": "возникать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "arised",
+        "arises"
+      ],
+      "pastParticiple": [
+        "arose",
+        "arised"
+      ]
+    },
+    "examples": {
+      "infinitive": "Problems arise every day.",
+      "pastSimple": "A problem arose yesterday.",
+      "pastParticiple": "Many problems have arisen recently."
+    }
+  },
+  {
+    "id": 60,
+    "infinitive": "awake",
+    "pastSimple": "awoke",
+    "pastParticiple": "awoken",
+    "translation": "пробуждаться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "awaked",
+        "awakes"
+      ],
+      "pastParticiple": [
+        "awoke",
+        "awaked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I awake early every morning.",
+      "pastSimple": "I awoke at 6 AM yesterday.",
+      "pastParticiple": "I have awoken early today."
+    }
+  },
+  {
+    "id": 61,
+    "infinitive": "bear",
+    "pastSimple": "bore",
+    "pastParticiple": "borne",
+    "translation": "нести, выносить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "beared",
+        "bears"
+      ],
+      "pastParticiple": [
+        "bore",
+        "beared"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bear the responsibility every day.",
+      "pastSimple": "I bore the burden yesterday.",
+      "pastParticiple": "I have borne this weight for years."
+    }
+  },
+  {
+    "id": 62,
+    "infinitive": "beat",
+    "pastSimple": "beat",
+    "pastParticiple": "beaten",
+    "translation": "бить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "beated",
+        "beats"
+      ],
+      "pastParticiple": [
+        "beat",
+        "beated"
+      ]
+    },
+    "examples": {
+      "infinitive": "I beat the drum every day.",
+      "pastSimple": "I beat him at chess yesterday.",
+      "pastParticiple": "I have beaten him many times."
+    }
+  },
+  {
+    "id": 63,
+    "infinitive": "become",
+    "pastSimple": "became",
+    "pastParticiple": "become",
+    "translation": "становиться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "becomed",
+        "becomes"
+      ],
+      "pastParticiple": [
+        "became",
+        "becomed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I become stronger every day.",
+      "pastSimple": "I became a teacher yesterday.",
+      "pastParticiple": "I have become wiser over time."
+    }
+  },
+  {
+    "id": 64,
+    "infinitive": "begin",
+    "pastSimple": "began",
+    "pastParticiple": "begun",
+    "translation": "начинать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "beginned",
+        "begins"
+      ],
+      "pastParticiple": [
+        "began",
+        "beginned"
+      ]
+    },
+    "examples": {
+      "infinitive": "I begin work at 9 AM every day.",
+      "pastSimple": "I began studying yesterday.",
+      "pastParticiple": "I have begun a new project."
+    }
+  },
+  {
+    "id": 65,
+    "infinitive": "bend",
+    "pastSimple": "bent",
+    "pastParticiple": "bent",
+    "translation": "гнуть",
+    "incorrectOptions": {
+      "pastSimple": [
+        "bended",
+        "bends"
+      ],
+      "pastParticiple": [
+        "bended",
+        "bends"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bend the wire every day.",
+      "pastSimple": "I bent the metal yesterday.",
+      "pastParticiple": "I have bent many wires."
+    }
+  },
+  {
+    "id": 66,
+    "infinitive": "bet",
+    "pastSimple": "bet",
+    "pastParticiple": "bet",
+    "translation": "делать ставку",
+    "incorrectOptions": {
+      "pastSimple": [
+        "betted",
+        "bets"
+      ],
+      "pastParticiple": [
+        "betted",
+        "bets"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bet on horses every weekend.",
+      "pastSimple": "I bet $100 yesterday.",
+      "pastParticiple": "I have bet on many races."
+    }
+  },
+  {
+    "id": 67,
+    "infinitive": "bid",
+    "pastSimple": "bid",
+    "pastParticiple": "bid",
+    "translation": "предлагать цену",
+    "incorrectOptions": {
+      "pastSimple": [
+        "bidded",
+        "bids"
+      ],
+      "pastParticiple": [
+        "bidded",
+        "bids"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bid on items every day.",
+      "pastSimple": "I bid $500 yesterday.",
+      "pastParticiple": "I have bid on many auctions."
+    }
+  },
+  {
+    "id": 68,
+    "infinitive": "bind",
+    "pastSimple": "bound",
+    "pastParticiple": "bound",
+    "translation": "связывать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "binded",
+        "binds"
+      ],
+      "pastParticiple": [
+        "binded",
+        "binds"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bind books every day.",
+      "pastSimple": "I bound the documents yesterday.",
+      "pastParticiple": "I have bound many books."
+    }
+  },
+  {
+    "id": 69,
+    "infinitive": "bite",
+    "pastSimple": "bit",
+    "pastParticiple": "bitten",
+    "translation": "кусать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "bited",
+        "bites"
+      ],
+      "pastParticiple": [
+        "bit",
+        "bited"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bite into apples every day.",
+      "pastSimple": "I bit my tongue yesterday.",
+      "pastParticiple": "I have bitten my lip many times."
+    }
+  },
+  {
+    "id": 70,
+    "infinitive": "blow",
+    "pastSimple": "blew",
+    "pastParticiple": "blown",
+    "translation": "дуть",
+    "incorrectOptions": {
+      "pastSimple": [
+        "blowed",
+        "blows"
+      ],
+      "pastParticiple": [
+        "blew",
+        "blowed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I blow on hot food every day.",
+      "pastSimple": "I blew out the candles yesterday.",
+      "pastParticiple": "I have blown many bubbles."
+    }
+  },
+  {
+    "id": 71,
+    "infinitive": "break",
+    "pastSimple": "broke",
+    "pastParticiple": "broken",
+    "translation": "ломать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "breaked",
+        "breaks"
+      ],
+      "pastParticiple": [
+        "broke",
+        "breaked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I break eggs carefully every day.",
+      "pastSimple": "I broke my phone yesterday.",
+      "pastParticiple": "I have broken many things."
+    }
+  },
+  {
+    "id": 72,
+    "infinitive": "breed",
+    "pastSimple": "bred",
+    "pastParticiple": "bred",
+    "translation": "разводить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "breeded",
+        "breeds"
+      ],
+      "pastParticiple": [
+        "breeded",
+        "breeds"
+      ]
+    },
+    "examples": {
+      "infinitive": "I breed dogs every year.",
+      "pastSimple": "I bred horses yesterday.",
+      "pastParticiple": "I have bred many animals."
+    }
+  },
+  {
+    "id": 73,
+    "infinitive": "bring",
+    "pastSimple": "brought",
+    "pastParticiple": "brought",
+    "translation": "приносить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "bringed",
+        "brings"
+      ],
+      "pastParticiple": [
+        "bringed",
+        "brings"
+      ]
+    },
+    "examples": {
+      "infinitive": "I bring lunch every day.",
+      "pastSimple": "I brought my friend yesterday.",
+      "pastParticiple": "I have brought many gifts."
+    }
+  },
+  {
+    "id": 74,
+    "infinitive": "build",
+    "pastSimple": "built",
+    "pastParticiple": "built",
+    "translation": "строить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "builded",
+        "builds"
+      ],
+      "pastParticiple": [
+        "builded",
+        "builds"
+      ]
+    },
+    "examples": {
+      "infinitive": "I build models every day.",
+      "pastSimple": "I built a house yesterday.",
+      "pastParticiple": "I have built many things."
+    }
+  },
+  {
+    "id": 75,
+    "infinitive": "burn",
+    "pastSimple": "burned/burnt",
+    "pastParticiple": "burned/burnt",
+    "translation": "гореть",
+    "incorrectOptions": {
+      "pastSimple": [
+        "burned",
+        "burns"
+      ],
+      "pastParticiple": [
+        "burned",
+        "burns"
+      ]
+    },
+    "examples": {
+      "infinitive": "I burn wood every day.",
+      "pastSimple": "I burned the paper yesterday.",
+      "pastParticiple": "I have burned many things."
+    }
+  },
+  {
+    "id": 76,
+    "infinitive": "burst",
+    "pastSimple": "burst",
+    "pastParticiple": "burst",
+    "translation": "взрываться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "bursted",
+        "bursts"
+      ],
+      "pastParticiple": [
+        "bursted",
+        "bursts"
+      ]
+    },
+    "examples": {
+      "infinitive": "Balloons burst every day.",
+      "pastSimple": "The balloon burst yesterday.",
+      "pastParticiple": "Many balloons have burst."
+    }
+  },
+  {
+    "id": 77,
+    "infinitive": "buy",
+    "pastSimple": "bought",
+    "pastParticiple": "bought",
+    "translation": "покупать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "buyed",
+        "buys"
+      ],
+      "pastParticiple": [
+        "buyed",
+        "buys"
+      ]
+    },
+    "examples": {
+      "infinitive": "I buy groceries every day.",
+      "pastSimple": "I bought a car yesterday.",
+      "pastParticiple": "I have bought many things."
+    }
+  },
+  {
+    "id": 78,
+    "infinitive": "catch",
+    "pastSimple": "caught",
+    "pastParticiple": "caught",
+    "translation": "ловить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "catched",
+        "catches"
+      ],
+      "pastParticiple": [
+        "catched",
+        "catches"
+      ]
+    },
+    "examples": {
+      "infinitive": "I catch balls every day.",
+      "pastSimple": "I caught a fish yesterday.",
+      "pastParticiple": "I have caught many fish."
+    }
+  },
+  {
+    "id": 79,
+    "infinitive": "choose",
+    "pastSimple": "chose",
+    "pastParticiple": "chosen",
+    "translation": "выбирать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "choosed",
+        "chooses"
+      ],
+      "pastParticiple": [
+        "chose",
+        "choosed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I choose carefully every day.",
+      "pastSimple": "I chose the red one yesterday.",
+      "pastParticiple": "I have chosen wisely."
+    }
+  },
+  {
+    "id": 80,
+    "infinitive": "cling",
+    "pastSimple": "clung",
+    "pastParticiple": "clung",
+    "translation": "цепляться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "clinged",
+        "clings"
+      ],
+      "pastParticiple": [
+        "clinged",
+        "clings"
+      ]
+    },
+    "examples": {
+      "infinitive": "I cling to hope every day.",
+      "pastSimple": "I clung to the rope yesterday.",
+      "pastParticiple": "I have clung to my beliefs."
+    }
+  },
+  {
+    "id": 81,
+    "infinitive": "come",
+    "pastSimple": "came",
+    "pastParticiple": "come",
+    "translation": "приходить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "comed",
+        "comes"
+      ],
+      "pastParticiple": [
+        "came",
+        "comed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I come to work every day.",
+      "pastSimple": "I came home late yesterday.",
+      "pastParticiple": "I have come a long way."
+    }
+  },
+  {
+    "id": 82,
+    "infinitive": "cost",
+    "pastSimple": "cost",
+    "pastParticiple": "cost",
+    "translation": "стоить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "costed",
+        "costs"
+      ],
+      "pastParticiple": [
+        "costed",
+        "costs"
+      ]
+    },
+    "examples": {
+      "infinitive": "This costs $10 every day.",
+      "pastSimple": "This cost $20 yesterday.",
+      "pastParticiple": "This has cost me a lot."
+    }
+  },
+  {
+    "id": 83,
+    "infinitive": "creep",
+    "pastSimple": "crept",
+    "pastParticiple": "crept",
+    "translation": "ползти",
+    "incorrectOptions": {
+      "pastSimple": [
+        "creeped",
+        "creeps"
+      ],
+      "pastParticiple": [
+        "creeped",
+        "creeps"
+      ]
+    },
+    "examples": {
+      "infinitive": "I creep quietly every day.",
+      "pastSimple": "I crept up the stairs yesterday.",
+      "pastParticiple": "I have crept past many guards."
+    }
+  },
+  {
+    "id": 84,
+    "infinitive": "cut",
+    "pastSimple": "cut",
+    "pastParticiple": "cut",
+    "translation": "резать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "cuted",
+        "cuts"
+      ],
+      "pastParticiple": [
+        "cuted",
+        "cuts"
+      ]
+    },
+    "examples": {
+      "infinitive": "I cut vegetables every day.",
+      "pastSimple": "I cut my finger yesterday.",
+      "pastParticiple": "I have cut many things."
+    }
+  },
+  {
+    "id": 85,
+    "infinitive": "deal",
+    "pastSimple": "dealt",
+    "pastParticiple": "dealt",
+    "translation": "иметь дело",
+    "incorrectOptions": {
+      "pastSimple": [
+        "dealed",
+        "deals"
+      ],
+      "pastParticiple": [
+        "dealed",
+        "deals"
+      ]
+    },
+    "examples": {
+      "infinitive": "I deal with problems every day.",
+      "pastSimple": "I dealt with the issue yesterday.",
+      "pastParticiple": "I have dealt with many situations."
+    }
+  },
+  {
+    "id": 86,
+    "infinitive": "dig",
+    "pastSimple": "dug",
+    "pastParticiple": "dug",
+    "translation": "копать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "digged",
+        "digs"
+      ],
+      "pastParticiple": [
+        "digged",
+        "digs"
+      ]
+    },
+    "examples": {
+      "infinitive": "I dig in the garden every day.",
+      "pastSimple": "I dug a hole yesterday.",
+      "pastParticiple": "I have dug many holes."
+    }
+  },
+  {
+    "id": 87,
+    "infinitive": "draw",
+    "pastSimple": "drew",
+    "pastParticiple": "drawn",
+    "translation": "рисовать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "drawed",
+        "draws"
+      ],
+      "pastParticiple": [
+        "drew",
+        "drawed"
+      ]
+    },
+    "examples": {
+      "infinitive": "I draw pictures every day.",
+      "pastSimple": "I drew a portrait yesterday.",
+      "pastParticiple": "I have drawn many pictures."
+    }
+  },
+  {
+    "id": 88,
+    "infinitive": "dream",
+    "pastSimple": "dreamed/dreamt",
+    "pastParticiple": "dreamed/dreamt",
+    "translation": "мечтать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "dreamed",
+        "dreams"
+      ],
+      "pastParticiple": [
+        "dreamed",
+        "dreams"
+      ]
+    },
+    "examples": {
+      "infinitive": "I dream every night.",
+      "pastSimple": "I dreamed about flying yesterday.",
+      "pastParticiple": "I have dreamed many dreams."
+    }
+  },
+  {
+    "id": 89,
+    "infinitive": "drink",
+    "pastSimple": "drank",
+    "pastParticiple": "drunk",
+    "translation": "пить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "drinked",
+        "drinks"
+      ],
+      "pastParticiple": [
+        "drank",
+        "drinked"
+      ]
+    },
+    "examples": {
+      "infinitive": "I drink water every day.",
+      "pastSimple": "I drank coffee yesterday.",
+      "pastParticiple": "I have drunk many cups of tea."
+    }
+  },
+  {
+    "id": 90,
+    "infinitive": "drive",
+    "pastSimple": "drove",
+    "pastParticiple": "driven",
+    "translation": "водить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "drived",
+        "drives"
+      ],
+      "pastParticiple": [
+        "drove",
+        "drived"
+      ]
+    },
+    "examples": {
+      "infinitive": "I drive to work every day.",
+      "pastSimple": "I drove to the store yesterday.",
+      "pastParticiple": "I have driven many cars."
+    }
+  },
+  {
+    "id": 91,
+    "infinitive": "eat",
+    "pastSimple": "ate",
+    "pastParticiple": "eaten",
+    "translation": "есть",
+    "incorrectOptions": {
+      "pastSimple": [
+        "eated",
+        "eats"
+      ],
+      "pastParticiple": [
+        "ate",
+        "eated"
+      ]
+    },
+    "examples": {
+      "infinitive": "I eat breakfast every day.",
+      "pastSimple": "I ate pizza yesterday.",
+      "pastParticiple": "I have eaten many meals."
+    }
+  },
+  {
+    "id": 92,
+    "infinitive": "fall",
+    "pastSimple": "fell",
+    "pastParticiple": "fallen",
+    "translation": "падать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "falled",
+        "falls"
+      ],
+      "pastParticiple": [
+        "fell",
+        "falled"
+      ]
+    },
+    "examples": {
+      "infinitive": "Leaves fall every autumn.",
+      "pastSimple": "I fell down yesterday.",
+      "pastParticiple": "I have fallen many times."
+    }
+  },
+  {
+    "id": 93,
+    "infinitive": "feed",
+    "pastSimple": "fed",
+    "pastParticiple": "fed",
+    "translation": "кормить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "feeded",
+        "feeds"
+      ],
+      "pastParticiple": [
+        "feeded",
+        "feeds"
+      ]
+    },
+    "examples": {
+      "infinitive": "I feed my cat every day.",
+      "pastSimple": "I fed the birds yesterday.",
+      "pastParticiple": "I have fed many animals."
+    }
+  },
+  {
+    "id": 94,
+    "infinitive": "feel",
+    "pastSimple": "felt",
+    "pastParticiple": "felt",
+    "translation": "чувствовать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "feeld",
+        "feels"
+      ],
+      "pastParticiple": [
+        "feeld",
+        "feels"
+      ]
+    },
+    "examples": {
+      "infinitive": "I feel happy every day.",
+      "pastSimple": "I felt sad yesterday.",
+      "pastParticiple": "I have felt many emotions."
+    }
+  },
+  {
+    "id": 95,
+    "infinitive": "fight",
+    "pastSimple": "fought",
+    "pastParticiple": "fought",
+    "translation": "бороться",
+    "incorrectOptions": {
+      "pastSimple": [
+        "fighted",
+        "fights"
+      ],
+      "pastParticiple": [
+        "fighted",
+        "fights"
+      ]
+    },
+    "examples": {
+      "infinitive": "I fight for justice every day.",
+      "pastSimple": "I fought with my brother yesterday.",
+      "pastParticiple": "I have fought many battles."
+    }
+  },
+  {
+    "id": 96,
+    "infinitive": "find",
+    "pastSimple": "found",
+    "pastParticiple": "found",
+    "translation": "находить",
+    "incorrectOptions": {
+      "pastSimple": [
+        "finded",
+        "finds"
+      ],
+      "pastParticiple": [
+        "finded",
+        "finds"
+      ]
+    },
+    "examples": {
+      "infinitive": "I find new things every day.",
+      "pastSimple": "I found my keys yesterday.",
+      "pastParticiple": "I have found many treasures."
+    }
+  },
+  {
+    "id": 97,
+    "infinitive": "fly",
+    "pastSimple": "flew",
+    "pastParticiple": "flown",
+    "translation": "летать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "flied",
+        "flies"
+      ],
+      "pastParticiple": [
+        "flew",
+        "flied"
+      ]
+    },
+    "examples": {
+      "infinitive": "Birds fly every day.",
+      "pastSimple": "I flew to Paris yesterday.",
+      "pastParticiple": "I have flown many times."
+    }
+  },
+  {
+    "id": 98,
+    "infinitive": "forbid",
+    "pastSimple": "forbade",
+    "pastParticiple": "forbidden",
+    "translation": "запрещать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "forbided",
+        "forbids"
+      ],
+      "pastParticiple": [
+        "forbade",
+        "forbided"
+      ]
+    },
+    "examples": {
+      "infinitive": "I forbid smoking every day.",
+      "pastSimple": "I forbade him to go yesterday.",
+      "pastParticiple": "I have forbidden many things."
+    }
+  },
+  {
+    "id": 99,
+    "infinitive": "forget",
+    "pastSimple": "forgot",
+    "pastParticiple": "forgotten",
+    "translation": "забывать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "forgetted",
+        "forgets"
+      ],
+      "pastParticiple": [
+        "forgot",
+        "forgetted"
+      ]
+    },
+    "examples": {
+      "infinitive": "I forget things every day.",
+      "pastSimple": "I forgot my password yesterday.",
+      "pastParticiple": "I have forgotten many things."
+    }
+  },
+  {
+    "id": 100,
+    "infinitive": "forgive",
+    "pastSimple": "forgave",
+    "pastParticiple": "forgiven",
+    "translation": "прощать",
+    "incorrectOptions": {
+      "pastSimple": [
+        "forgived",
+        "forgives"
+      ],
+      "pastParticiple": [
+        "forgave",
+        "forgived"
+      ]
+    },
+    "examples": {
+      "infinitive": "I forgive easily every day.",
+      "pastSimple": "I forgave him yesterday.",
+      "pastParticiple": "I have forgiven many people."
+    }
   }
 ]
